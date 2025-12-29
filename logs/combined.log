@@ -1,0 +1,700 @@
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:19:29"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:19:29"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:20:27"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:20:27"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:21:08"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:21:08"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:21:20"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:21:20"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:21:30"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:21:30"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:21:41"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:21:42"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:21:56"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:21:56"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:22:43"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:22:43"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:22:51"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:22:51"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:25:06"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:25:06"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:25:30"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:25:30"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:26:40"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:26:40"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:28:18"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:28:18"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:28:32"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:28:32"}
+{"level":"info","message":"New user registered: singhsakshi0365@gmail.com (student)","service":"atblms-api","timestamp":"2025-12-26 10:29:45"}
+{"level":"info","message":"Leave request submitted by student 694e1641f68a6de9924b0a9a for 2 days","service":"atblms-api","timestamp":"2025-12-26 10:30:26"}
+{"level":"info","message":"Learning gap analysis completed for leave request 694e166af68a6de9924b0ad6","service":"atblms-api","timestamp":"2025-12-26 10:30:26"}
+{"level":"info","message":"Generating MCQ questions...","service":"atblms-api","timestamp":"2025-12-26 10:30:26"}
+{"level":"error","message":"Error generating MCQ questions: 401 Incorrect API key provided: your-ope************here. You can find your API key at https://platform.openai.com/account/api-keys.","service":"atblms-api","timestamp":"2025-12-26 10:30:27"}
+{"level":"error","message":"Generate tests error: Failed to generate MCQ questions","service":"atblms-api","timestamp":"2025-12-26 10:30:27"}
+{"level":"info","message":"Leave request submitted by student 694e1641f68a6de9924b0a9a for 2 days","service":"atblms-api","timestamp":"2025-12-26 10:30:29"}
+{"level":"info","message":"Learning gap analysis completed for leave request 694e166df68a6de9924b0ae8","service":"atblms-api","timestamp":"2025-12-26 10:30:29"}
+{"level":"info","message":"Generating MCQ questions...","service":"atblms-api","timestamp":"2025-12-26 10:30:29"}
+{"level":"error","message":"Error generating MCQ questions: 401 Incorrect API key provided: your-ope************here. You can find your API key at https://platform.openai.com/account/api-keys.","service":"atblms-api","timestamp":"2025-12-26 10:30:30"}
+{"level":"error","message":"Generate tests error: Failed to generate MCQ questions","service":"atblms-api","timestamp":"2025-12-26 10:30:30"}
+{"level":"info","message":"Leave request submitted by student 694e1641f68a6de9924b0a9a for 2 days","service":"atblms-api","timestamp":"2025-12-26 10:30:39"}
+{"level":"info","message":"Learning gap analysis completed for leave request 694e1677f68a6de9924b0afa","service":"atblms-api","timestamp":"2025-12-26 10:30:39"}
+{"level":"info","message":"Generating MCQ questions...","service":"atblms-api","timestamp":"2025-12-26 10:30:39"}
+{"level":"error","message":"Error generating MCQ questions: 401 Incorrect API key provided: your-ope************here. You can find your API key at https://platform.openai.com/account/api-keys.","service":"atblms-api","timestamp":"2025-12-26 10:30:40"}
+{"level":"error","message":"Generate tests error: Failed to generate MCQ questions","service":"atblms-api","timestamp":"2025-12-26 10:30:40"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:32:17"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:32:17"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:32:31"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:32:31"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:32:41"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:32:41"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:33:56"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:33:56"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:34:07"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:34:07"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:34:19"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:34:19"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:34:42"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:34:42"}
+{"level":"info","message":"User logged in: singhsakshi0365@gmail.com","service":"atblms-api","timestamp":"2025-12-26 10:35:09"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:37:12"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:37:12"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:37:23"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:37:23"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:37:51"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:37:51"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:38:00"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:38:00"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:38:20"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:38:20"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:39:01"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:39:01"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:39:51"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:39:51"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:40:04"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:40:04"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:40:33"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:40:33"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:41:27"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:41:27"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:42:51"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:42:51"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:42:53"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:42:53"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:42:54"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:42:54"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:42:56"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:42:57"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:42:59"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:42:59"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:44:27"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:44:27"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:44:29"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:44:29"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:44:31"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:44:31"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:44:33"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:44:33"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:44:35"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:44:35"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:44:37"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:44:37"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:45:05"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:45:05"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:45:07"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:45:07"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:45:09"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:45:09"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:45:24"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:45:24"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:46:05"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:46:05"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:47:14"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:47:14"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 10:50:48"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 10:50:48"}
+{"level":"info","message":"Logger OK","service":"atblms-api","timestamp":"2025-12-26 10:57:10"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:00:27"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:00:27"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:00:40"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:00:41"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:00:47"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:00:47"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:00:53"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:00:53"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:01:00"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:01:00"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:01:34"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:01:34"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:03:00"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:03:00"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:04:25"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:04:40"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:04:40"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:05:16"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:05:16"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:06:18"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:06:18"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:15:26"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:15:26"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:17:58"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:17:58"}
+{"level":"info","message":"User logged in: singhsakshi0365@gmail.com","service":"atblms-api","timestamp":"2025-12-26 11:18:15"}
+{"level":"error","message":"Get me error: Schema hasn't been registered for model \"Subject\".\nUse mongoose.model(name, schema)","service":"atblms-api","timestamp":"2025-12-26 11:18:48"}
+{"level":"error","message":"Get me error: Schema hasn't been registered for model \"Subject\".\nUse mongoose.model(name, schema)","service":"atblms-api","timestamp":"2025-12-26 11:18:48"}
+{"level":"error","message":"Registration error: User validation failed: role: `faculty` is not a valid enum value for path `role`.","service":"atblms-api","timestamp":"2025-12-26 11:20:55"}
+{"level":"error","message":"Registration error: User validation failed: role: `faculty` is not a valid enum value for path `role`.","service":"atblms-api","timestamp":"2025-12-26 11:20:57"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:21:34"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:21:34"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:23:45"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:23:45"}
+{"level":"error","message":"Registration error: User validation failed: role: `faculty` is not a valid enum value for path `role`.","service":"atblms-api","timestamp":"2025-12-26 11:24:34"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:25:24"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:25:24"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:38:05"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:38:05"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:38:43"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:39:10"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:39:10"}
+{"level":"info","message":"New user registered: sakshikumari24@navgurukul.org (teacher)","service":"atblms-api","timestamp":"2025-12-26 11:39:42"}
+{"level":"error","message":"Get me error: Cannot populate path `subjects` because it is not in your schema. Set the `strictPopulate` option to false to override.","service":"atblms-api","timestamp":"2025-12-26 11:40:47"}
+{"level":"error","message":"Get me error: Cannot populate path `subjects` because it is not in your schema. Set the `strictPopulate` option to false to override.","service":"atblms-api","timestamp":"2025-12-26 11:40:47"}
+{"level":"info","message":"User logged in: singhsakshi0365@gmail.com","service":"atblms-api","timestamp":"2025-12-26 11:40:55"}
+{"level":"error","message":"Get me error: Cannot populate path `subjects` because it is not in your schema. Set the `strictPopulate` option to false to override.","service":"atblms-api","timestamp":"2025-12-26 11:41:32"}
+{"level":"error","message":"Get me error: Cannot populate path `subjects` because it is not in your schema. Set the `strictPopulate` option to false to override.","service":"atblms-api","timestamp":"2025-12-26 11:41:32"}
+{"level":"info","message":"User logged in: sakshikumari24@navgurukul.org","service":"atblms-api","timestamp":"2025-12-26 11:42:21"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:47:10"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:47:10"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:47:20"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:47:20"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:47:30"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:47:30"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:47:43"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:47:43"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:48:12"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:48:12"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:48:30"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:48:30"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:48:44"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:48:44"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:49:09"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:49:09"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:49:23"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:49:23"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:50:43"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:50:43"}
+{"level":"info","message":"User logged in: singhsakshi0365@gmail.com","service":"atblms-api","timestamp":"2025-12-26 11:51:00"}
+{"level":"info","message":"User logged in: sakshikumari24@navgurukul.org","service":"atblms-api","timestamp":"2025-12-26 11:51:51"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:53:57"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:53:57"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:54:11"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:54:11"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:54:38"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:54:38"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:55:15"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:55:15"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:55:25"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:55:25"}
+{"level":"error","message":"Get me error: Cannot populate path `subjects` because it is not in your schema. Set the `strictPopulate` option to false to override.","service":"atblms-api","timestamp":"2025-12-26 11:55:25"}
+{"level":"error","message":"Get me error: Cannot populate path `subjects` because it is not in your schema. Set the `strictPopulate` option to false to override.","service":"atblms-api","timestamp":"2025-12-26 11:55:25"}
+{"level":"error","message":"Get me error: Cannot populate path `subjects` because it is not in your schema. Set the `strictPopulate` option to false to override.","service":"atblms-api","timestamp":"2025-12-26 11:55:25"}
+{"level":"error","message":"Get me error: Cannot populate path `subjects` because it is not in your schema. Set the `strictPopulate` option to false to override.","service":"atblms-api","timestamp":"2025-12-26 11:55:25"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:58:19"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:58:19"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 11:58:37"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 11:58:37"}
+{"level":"info","message":"User logged in: sakshikumari24@navgurukul.org","service":"atblms-api","timestamp":"2025-12-26 11:59:08"}
+{"level":"info","message":"User logged in: singhsakshi0365@gmail.com","service":"atblms-api","timestamp":"2025-12-26 11:59:59"}
+{"level":"info","message":"User logged in: sakshikumari24@navgurukul.org","service":"atblms-api","timestamp":"2025-12-26 12:00:55"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 12:06:42"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 12:06:42"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 12:06:52"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 12:06:52"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 12:07:23"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 12:07:23"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 12:07:56"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 12:07:56"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 12:08:40"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 12:08:40"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 12:09:43"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 12:09:43"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 12:10:06"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 12:10:06"}
+{"level":"error","message":"Get me error: Cannot populate path `subjects` because it is not in your schema. Set the `strictPopulate` option to false to override.","service":"atblms-api","timestamp":"2025-12-26 12:17:25"}
+{"level":"error","message":"Get me error: Cannot populate path `subjects` because it is not in your schema. Set the `strictPopulate` option to false to override.","service":"atblms-api","timestamp":"2025-12-26 12:17:25"}
+{"level":"info","message":"User logged in: singhsakshi0365@gmail.com","service":"atblms-api","timestamp":"2025-12-26 12:17:31"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 12:21:32"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 12:21:32"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 12:21:45"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 12:21:45"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 12:22:18"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 12:22:18"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 12:22:47"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 12:22:47"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 12:23:14"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 12:23:14"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 12:23:40"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 12:23:40"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 12:24:13"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 12:24:13"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 12:24:28"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 12:24:28"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 12:24:56"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 12:24:56"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 12:25:13"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 12:25:13"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 12:25:55"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 12:25:55"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 12:26:26"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 12:26:26"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 12:31:19"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 12:31:19"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:34:10"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:34:10"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:34:21"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:34:21"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:34:51"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:34:51"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:35:31"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:35:31"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:35:42"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:35:42"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:35:54"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:35:54"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:36:55"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:36:55"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:37:09"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:37:09"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:37:15"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:37:15"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:37:22"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:37:22"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:37:29"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:37:29"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:39:47"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:39:48"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:40:43"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:40:43"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:41:14"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:41:14"}
+{"level":"error","message":"Get me error: Cannot populate path `subjects` because it is not in your schema. Set the `strictPopulate` option to false to override.","service":"atblms-api","timestamp":"2025-12-26 13:41:19"}
+{"level":"error","message":"Get me error: Cannot populate path `subjects` because it is not in your schema. Set the `strictPopulate` option to false to override.","service":"atblms-api","timestamp":"2025-12-26 13:41:19"}
+{"level":"info","message":"User logged in: singhsakshi0365@gmail.com","service":"atblms-api","timestamp":"2025-12-26 13:41:27"}
+{"level":"info","message":"User logged in: sakshikumari24@navgurukul.org","service":"atblms-api","timestamp":"2025-12-26 13:41:57"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:42:27"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:42:27"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:45:00"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:45:00"}
+{"level":"error","message":"Get me error: Cannot populate path `subjects` because it is not in your schema. Set the `strictPopulate` option to false to override.","service":"atblms-api","timestamp":"2025-12-26 13:45:36"}
+{"level":"error","message":"Get me error: Cannot populate path `subjects` because it is not in your schema. Set the `strictPopulate` option to false to override.","service":"atblms-api","timestamp":"2025-12-26 13:45:36"}
+{"level":"info","message":"User logged in: singhsakshi0365@gmail.com","service":"atblms-api","timestamp":"2025-12-26 13:45:43"}
+{"level":"info","message":"User logged in: singhsakshi0365@gmail.com","service":"atblms-api","timestamp":"2025-12-26 13:45:56"}
+{"level":"error","message":"Get me error: Cannot populate path `subjects` because it is not in your schema. Set the `strictPopulate` option to false to override.","service":"atblms-api","timestamp":"2025-12-26 13:46:04"}
+{"level":"error","message":"Get me error: Cannot populate path `subjects` because it is not in your schema. Set the `strictPopulate` option to false to override.","service":"atblms-api","timestamp":"2025-12-26 13:46:04"}
+{"level":"info","message":"User logged in: sakshikumari24@navgurukul.org","service":"atblms-api","timestamp":"2025-12-26 13:46:13"}
+{"level":"error","message":"Get me error: Cannot populate path `subjects` because it is not in your schema. Set the `strictPopulate` option to false to override.","service":"atblms-api","timestamp":"2025-12-26 13:47:49"}
+{"level":"error","message":"Get me error: Cannot populate path `subjects` because it is not in your schema. Set the `strictPopulate` option to false to override.","service":"atblms-api","timestamp":"2025-12-26 13:47:49"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:48:45"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:48:45"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:49:42"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:49:42"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:50:22"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:50:22"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:51:30"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:51:30"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:51:44"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:51:44"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:52:33"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:52:33"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:52:44"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:52:44"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:53:07"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:53:07"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:53:26"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:53:26"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:53:41"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:53:41"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:53:57"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:53:57"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:54:22"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:54:22"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:54:57"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:54:57"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:55:13"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:55:13"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:56:02"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:56:02"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:56:26"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:56:26"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:57:11"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:57:11"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 13:57:25"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 13:57:25"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 14:03:00"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 14:03:00"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 14:03:05"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 14:03:05"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 14:07:24"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 14:07:45"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 14:07:45"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 14:14:42"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 14:14:42"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 14:14:57"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 14:14:57"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 14:16:59"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 14:16:59"}
+{"level":"error","message":"Google auth error: Wrong number of segments in token: test","service":"atblms-api","timestamp":"2025-12-26 14:18:28"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 14:20:26"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 14:20:26"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 14:21:03"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 14:21:03"}
+{"level":"info","message":"User logged in via Google: sakshikumari24@navgurukul.org","service":"atblms-api","timestamp":"2025-12-26 14:22:53"}
+{"level":"info","message":"User logged in via Google: singhsakshi0365@gmail.com","service":"atblms-api","timestamp":"2025-12-26 14:23:18"}
+{"level":"info","message":"User logged in via Google: singhsakshi0365@gmail.com","service":"atblms-api","timestamp":"2025-12-26 14:23:35"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 14:28:31"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 14:28:31"}
+{"level":"error","message":"Photo upload error: AuditLog validation failed: action: `profile_photo_updated` is not a valid enum value for path `action`.","service":"atblms-api","timestamp":"2025-12-26 14:31:46"}
+{"level":"error","message":"Get me error: Cannot populate path `subjects` because it is not in your schema. Set the `strictPopulate` option to false to override.","service":"atblms-api","timestamp":"2025-12-26 14:33:14"}
+{"level":"error","message":"Get me error: Cannot populate path `subjects` because it is not in your schema. Set the `strictPopulate` option to false to override.","service":"atblms-api","timestamp":"2025-12-26 14:33:14"}
+{"level":"info","message":"User logged in via Google: singhsakshi0365@gmail.com","service":"atblms-api","timestamp":"2025-12-26 14:33:21"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 14:34:17"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 14:34:17"}
+{"level":"error","message":"Get me error: Cannot populate path `subjects` because it is not in your schema. Set the `strictPopulate` option to false to override.","service":"atblms-api","timestamp":"2025-12-26 14:34:56"}
+{"level":"error","message":"Get me error: Cannot populate path `subjects` because it is not in your schema. Set the `strictPopulate` option to false to override.","service":"atblms-api","timestamp":"2025-12-26 14:34:56"}
+{"level":"info","message":"User logged in via Google: singhsakshi0365@gmail.com","service":"atblms-api","timestamp":"2025-12-26 14:35:03"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 14:36:51"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 14:36:51"}
+{"level":"info","message":"User 694e1641f68a6de9924b0a9a updated profile photo","service":"atblms-api","timestamp":"2025-12-26 14:42:40"}
+{"level":"info","message":"User 694e1641f68a6de9924b0a9a updated profile photo","service":"atblms-api","timestamp":"2025-12-26 14:43:12"}
+{"level":"info","message":"Leave request submitted by student 694e1641f68a6de9924b0a9a","service":"atblms-api","timestamp":"2025-12-26 14:43:27"}
+{"level":"info","message":"Leave request 694e51b79801e29672841fb9 approved by teacher 694e26a5285babf8d1e10cc8","service":"atblms-api","timestamp":"2025-12-26 14:45:04"}
+{"level":"info","message":"User logged in via Google: sakshikumari24@navgurukul.org","service":"atblms-api","timestamp":"2025-12-26 14:54:24"}
+{"level":"info","message":"User logged in via Google: singhsakshi0365@gmail.com","service":"atblms-api","timestamp":"2025-12-26 14:54:47"}
+{"level":"info","message":"User logged in via Google: sakshikumari24@navgurukul.org","service":"atblms-api","timestamp":"2025-12-26 14:56:40"}
+{"level":"info","message":"User logged in via Google: singhsakshi0365@gmail.com","service":"atblms-api","timestamp":"2025-12-26 14:57:01"}
+{"level":"info","message":"User 694e1641f68a6de9924b0a9a updated profile photo","service":"atblms-api","timestamp":"2025-12-26 14:57:39"}
+{"level":"info","message":"New user registered via Google: sakshichouhan0365@gmail.com","service":"atblms-api","timestamp":"2025-12-26 14:59:03"}
+{"level":"info","message":"Leave request submitted by student 694e555f9801e29672842084","service":"atblms-api","timestamp":"2025-12-26 14:59:36"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 15:00:54"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 15:00:54"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 15:02:45"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 15:02:45"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 15:08:47"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 15:08:47"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 16:24:06"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 16:24:06"}
+{"level":"info","message":"User logged in via Google: sakshikumari24@navgurukul.org","service":"atblms-api","timestamp":"2025-12-26 16:24:21"}
+{"level":"info","message":"Leave request 694e55809801e296728420b1 rejected by teacher 694e26a5285babf8d1e10cc8","service":"atblms-api","timestamp":"2025-12-26 16:24:28"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 16:26:14"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 16:26:14"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 16:27:26"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 16:27:26"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 16:28:52"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 16:28:52"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 16:31:31"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 16:31:31"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 16:31:52"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 16:31:52"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 16:32:10"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-26 16:32:55"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-26 16:32:55"}
+{"level":"info","message":"User logged in via Google: sakshikumari24@navgurukul.org","service":"atblms-api","timestamp":"2025-12-26 16:33:38"}
+{"level":"info","message":"User logged in via Google: sakshikumari24@navgurukul.org","service":"atblms-api","timestamp":"2025-12-26 16:42:55"}
+{"level":"info","message":"User 694e555f9801e29672842084 updated profile photo","service":"atblms-api","timestamp":"2025-12-26 16:43:49"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 09:30:13"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 09:30:13"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 09:30:13"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 09:32:45"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 09:35:58"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 09:35:58"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 09:35:58"}
+{"level":"info","message":"User logged in via Google: sakshikumari24@navgurukul.org","service":"atblms-api","timestamp":"2025-12-27 09:44:12"}
+{"level":"info","message":"User logged in via Google: singhsakshi0365@gmail.com","service":"atblms-api","timestamp":"2025-12-27 09:45:22"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 09:50:41"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 09:50:49"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 09:51:43"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 09:53:27"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 09:56:20"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 09:58:12"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 09:59:03"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 09:59:59"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:01:48"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:02:21"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:02:31"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:04:22"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:05:00"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:05:09"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:05:41"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:06:03"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:06:43"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:12:07"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:13:34"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:14:11"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:15:01"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:16:15"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:17:38"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:18:02"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:18:19"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:19:37"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:19:48"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:19:57"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:20:06"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:20:21"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:20:33"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:21:24"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:22:58"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:23:35"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:24:44"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:25:13"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:25:38"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:25:47"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:26:07"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 10:26:53"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 10:26:54"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 10:26:54"}
+{"level":"info","message":"User logged in via Google: sakshikumari24@navgurukul.org","service":"atblms-api","timestamp":"2025-12-27 10:27:32"}
+{"level":"info","message":"User logged in via Google: singhsakshi0365@gmail.com","service":"atblms-api","timestamp":"2025-12-27 10:28:29"}
+{"level":"info","message":"Leave request submitted by student 694e1641f68a6de9924b0a9a","service":"atblms-api","timestamp":"2025-12-27 10:29:36"}
+{"level":"error","message":"Error sending email to singhsakshi0365@gmail.com: getaddrinfo EAI_AGAIN smtp.gmail.com","service":"atblms-api","timestamp":"2025-12-27 10:29:36"}
+{"level":"error","message":"Error sending email to sakshikumari24@navgurukul.org: getaddrinfo EAI_AGAIN smtp.gmail.com","service":"atblms-api","timestamp":"2025-12-27 10:29:36"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 12:15:02"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 12:15:32"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 12:15:32"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 12:15:32"}
+{"level":"info","message":"User logged in via Google: sakshikumari24@navgurukul.org","service":"atblms-api","timestamp":"2025-12-27 12:15:56"}
+{"level":"info","message":"User logged in via Google: sakshikumari24@navgurukul.org","service":"atblms-api","timestamp":"2025-12-27 12:17:13"}
+{"level":"info","message":"User logged in via Google: singhsakshi0365@gmail.com","service":"atblms-api","timestamp":"2025-12-27 12:17:42"}
+{"level":"info","message":"User logged in via Google: singhsakshi0365@gmail.com","service":"atblms-api","timestamp":"2025-12-27 12:22:06"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 12:32:07"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 12:32:08"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 12:32:08"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 12:33:01"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 12:33:01"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 12:33:01"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 12:33:18"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 12:33:18"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 12:33:18"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 12:33:38"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 12:33:45"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:08:03"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:08:32"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:08:39"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:09:23"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:10:08"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:11:01"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:11:46"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:13:04"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:14:18"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:14:53"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:15:17"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 14:15:17"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 14:15:17"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:15:17"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:17:10"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:17:20"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:18:04"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:18:43"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:18:53"}
+{"level":"info","message":"Email transporter initialized with Ethereal test account: ua6csi4n5yxqyug4@ethereal.email","service":"atblms-api","timestamp":"2025-12-27 14:19:29"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:20:14"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 14:20:14"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 14:20:14"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:20:14"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:20:26"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:20:43"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 14:20:43"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 14:20:43"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:20:43"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:20:53"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:21:27"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 14:21:27"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 14:21:27"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:21:52"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 14:21:52"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 14:21:52"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:21:52"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:21:52"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:22:01"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 14:22:01"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 14:22:01"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:22:01"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:22:01"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:22:03"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 14:22:04"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:22:03"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 14:22:04"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:22:03"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:22:17"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 14:22:17"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 14:22:18"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:22:17"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:22:17"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:22:44"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:23:15"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 14:23:15"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 14:23:15"}
+{"level":"info","message":"User logged in via Google: singhsakshi0365@gmail.com","service":"atblms-api","timestamp":"2025-12-27 14:26:00"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:27:02"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:27:03"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:27:05"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 14:27:05"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 14:27:06"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:27:41"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:29:29"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:29:29"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:29:29"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:30:06"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 14:30:07"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 14:30:07"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:30:36"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:30:36"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:30:36"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 14:30:37"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 14:30:37"}
+{"level":"info","message":"User logged in via Google: singhsakshi0365@gmail.com","service":"atblms-api","timestamp":"2025-12-27 14:41:26"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:46:02"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 14:46:02"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 14:46:02"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:46:02"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:46:19"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 14:46:19"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 14:46:19"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:46:19"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:46:49"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 14:46:50"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 14:46:50"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:46:49"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:47:48"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 14:47:49"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 14:47:49"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:47:49"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:47:54"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 14:47:54"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 14:47:54"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:47:54"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:48:23"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:49:01"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:49:56"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 14:49:56"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 14:49:56"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 14:56:02"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 14:56:02"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 14:56:02"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:02:53"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:04:28"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 18:04:29"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 18:04:29"}
+{"level":"info","message":"User logged in via Google: sakshikumari24@navgurukul.org","service":"atblms-api","timestamp":"2025-12-27 18:06:00"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:20:12"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 18:20:13"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:20:13"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 18:20:13"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:20:24"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 18:20:25"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 18:20:25"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:20:24"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:20:46"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 18:20:46"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 18:20:46"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:20:46"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:21:06"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 18:21:06"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:21:06"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 18:21:06"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:21:14"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 18:21:15"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 18:21:15"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:21:15"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:21:26"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 18:21:27"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 18:21:27"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:21:27"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:21:46"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 18:21:46"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:21:46"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 18:21:46"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:22:50"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 18:22:51"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 18:22:51"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:22:51"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:29:33"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 18:29:33"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 18:29:33"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:29:33"}
+{"level":"info","message":"User logged in via Google: singhsakshi0365@gmail.com","service":"atblms-api","timestamp":"2025-12-27 18:30:48"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:32:19"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 18:32:19"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 18:32:19"}
+{"level":"info","message":"User logged in via Google: sakshikumari24@navgurukul.org","service":"atblms-api","timestamp":"2025-12-27 18:33:57"}
+{"level":"info","message":"Leave request submitted by student 694e1641f68a6de9924b0a9a","service":"atblms-api","timestamp":"2025-12-27 18:36:17"}
+{"level":"error","message":"Error sending email to singhsakshi0365@gmail.com: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-7ff7e0a19d8sm24628423b3a.42 - gsmtp","service":"atblms-api","timestamp":"2025-12-27 18:36:19"}
+{"level":"error","message":"Error sending email to sakshikumari24@navgurukul.org: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to\n535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a2f3d776b2sm229686275ad.98 - gsmtp","service":"atblms-api","timestamp":"2025-12-27 18:36:19"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:37:28"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 18:37:29"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 18:37:29"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:37:51"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 18:37:51"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 18:37:51"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:39:01"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 18:39:02"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 18:39:02"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:41:13"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 18:41:13"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 18:41:14"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:41:47"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 18:41:48"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 18:41:48"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:42:26"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 18:42:26"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 18:42:26"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:43:02"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 18:43:03"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 18:43:03"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:44:52"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 18:44:52"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 18:44:53"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:47:40"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 18:47:40"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 18:47:41"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:50:08"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 18:50:08"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 18:50:08"}
+{"level":"info","message":"User logged in via Google: singhsakshi0365@gmail.com","service":"atblms-api","timestamp":"2025-12-27 18:50:38"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:53:27"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 18:53:27"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 18:53:27"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:54:04"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 18:54:05"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 18:54:05"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:55:12"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 18:55:13"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 18:55:13"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:55:42"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 18:55:42"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 18:55:42"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:57:17"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 18:57:17"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 18:57:17"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:58:35"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 18:58:35"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 18:58:35"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 18:59:42"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 18:59:42"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 18:59:42"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 19:00:30"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 19:00:30"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 19:00:31"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 19:01:23"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 19:01:23"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 19:01:23"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 19:02:12"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 19:02:12"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 19:02:13"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 19:03:10"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 19:03:10"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 19:03:11"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 19:03:35"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 19:06:43"}
+{"level":"info","message":"Server running in development mode on port 5000","service":"atblms-api","timestamp":"2025-12-27 19:06:43"}
+{"level":"info","message":"MongoDB Connected: localhost","service":"atblms-api","timestamp":"2025-12-27 19:06:43"}
+{"level":"info","message":"Email transporter initialized with SMTP credentials","service":"atblms-api","timestamp":"2025-12-27 19:06:43"}
